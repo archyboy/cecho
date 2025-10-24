@@ -1,0 +1,116 @@
+Windows 10 will reach EOS (end of support) on October 14, 2025. For more information, see this article. Mozilla Support Logo Explore Help Articles
+    Community Forums
+    Ask a Question
+    Contribute
+    Home
+    Firefox
+    Settings
+    Make Firefox your default browser on Windows
+
+Ask a Question
+
+Still need help? Sign in to ask your question on our forums.
+Continue
+
+        Customize this article
+        Firefox
+
+Was this article helpful?
+Make Firefox your default browser on Windows
+Firefox
+Last updated:
+2 weeks, 1 day ago 72% of users voted this helpful
+
+Whether you're using Windows 10 or the latest Windows 11, this guide will help you set Firefox as your default browser with minimal fuss. Setting Firefox as your default browser on Windows has become a bit more involved due to changes in how Windows manages default applications. We introduced a new guidance notification feature to help you easily navigate these changes.
+Note: If you don’t currently have Firefox installed on your computer, first download and install Firefox.
+Table of Contents
+
+    How to set Firefox as your default browser
+        Make Firefox your default browser in Firefox Settings
+        Manually set Firefox as your default browser in Windows settings
+            For Windows 10
+            For Windows 11
+    Related articles
+
+How to set Firefox as your default browser
+Make Firefox your default browser in Firefox Settings
+
+    Click the menu button Fx89menuButton and select Settings.
+    In the General panel, find the Startup section.
+    If Firefox isn't currently set as your default browser, you'll see the message Firefox is not your default browser. Click Make Default…
+    If you see this toast notification, it indicates that the one-click default setting did not work, and you will need to take additional steps in your Windows settings.
+
+    Toast notification - set Firefox as default
+
+To easily open Firefox later, add a shortcut to your taskbar:
+
+    On your computer, open Firefox.
+    At the bottom, in the Windows taskbar, right-click the Firefox icon.
+    Click Pin to taskbar. 
+
+Manually set Firefox as your default browser in Windows settings
+
+If the guidance notifications do not appear, don't worry. You can manually set Firefox as your default browser by following these steps (click For Windows 10 or For Windows 11 below, to view the steps):
+
+Related articles
+
+    Make Firefox your default browser
+    Setting Firefox as the default browser does not work - What to do 
+
+
+Share this article: https://mzl.la/3BYfa2q
+
+These fine people helped write this article:
+AliceWyman, Chris Ilias, philipp, Michele Rodaro, ideato, Ashickur Rahman, Shannon Kularathna, Joni, Mark Schmidt, Marcelo Ghelman, JoshNiesler, YD, Rashid, Mark Heijl, Angela Lazar, Fabi, Julie, Abby, Denys, Lucas Siebert, BD
+Illustration of hands
+Volunteer
+
+Grow and share your expertise with others. Answer questions and improve our knowledge base.
+
+Learn More
+Mozilla
+
+    Report Trademark Abuse
+    Source code
+    Twitter
+    Join our Community
+    Explore Help Articles
+
+Firefox
+
+    Download
+    Firefox desktop
+    Android Browser
+    iOS Browser
+    Focus Browser
+
+Firefox for Developers
+
+    Developer Edition
+    Beta
+    Beta for Android
+    Nightly
+    Nightly for Android
+
+Mozilla Account
+
+    Sign In/Up
+    What Is It?
+    Reset Password
+    Sync Your Data
+    Get Help
+
+Language
+Language
+
+    Twitter(@firefox)
+    YouTube (firefoxchannel)
+    Instagram (firefox)
+
+Mozilla
+
+    mozilla.org Terms of Service Privacy Cookies Contact 
+
+Visit Mozilla Corporation’s not-for-profit parent, the Mozilla Foundation.
+
+Portions of this content are ©1998–2025 by individual mozilla.org contributors. Content available under a Creative Commons license.
